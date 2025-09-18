@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Single Price Grid Component</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      body {
+        background-color: rgb(183, 189, 193);
+        margin: 0;
+        padding: 0;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-content: center;
+        margin-top: 20vh;
+      }
+      .conteiner {
+        height: 400px;
+        width: 800px;
+
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+      }
+      .box1 {
+        background-color: white;
+        grid-column: 1/3;
+        grid-row: 1/2;
+        padding: 30px;
+      }
+      .box2 {
+        background-color: hsl(179, 62%, 43%);
+        grid-column: 1/2;
+        grid-row: 2/3;
+        padding: 30px;
+      }
+      .box3 {
+        background-color: hsla(179, 62%, 43%, 0.678);
+        grid-column: 2/3;
+        grid-row: 2/3;
+        padding: 30px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="conteiner">
+      <div class="box box1">
+        <h3 style="font-size: 40px; color: hsl(179, 62%, 43%)">
+          Join our community
+        </h3>
+        <h4 style="font-size: 29px; color: hsl(71, 73%, 54%)">
+          30-day, hassle-free money back guarantee
+        </h4>
+        <p
+          style="
+            font-size: 20px;
+            width: 600px;
+            color: rgb(201, 201, 202);
+            opacity: 30px;
+            gap: 40px;
+          "
+        >
+          Gain access to our full library of tutorials along with expert code
+          reviews. Perfect for any developers who are serious about honing their
+          skills.
+        </p>
+      </div>
+      <div class="box box2">
+        <h4 style="font-size: 30px; color: white">Monthly Subscription</h4>
+        <div style="display: flex; gap: 20px">
+          <h2 style="font-size: 40px; color: white">&dollar;29</h2>
+          <p style="margin-top: 50px; color: white; opacity: 30%">per month</p>
+        </div>
+        <p style="color: aliceblue; opacity: 50px">
+          Full access for less than &dollar;1 a day
+        </p>
+        <button
+          style="
+            background-color: hsl(71, 73%, 54%);
+            width: 300px;
+            height: 60px;
+            margin: 20px;
+          "
+        >
+          Sign Up
+        </button>
+      </div>
+      <div class="box box3">
+        <h3 style="color: aliceblue">Why Us</h3>
+        <p style="font-size: 30px; width: 300px; color: white; opacity: 50%">
+          Tutorials by industry experts Peer &amp; expert code review Coding
+          exercises Access to our GitHub repos Community forum Flashcard decks
+          New videos every week
+        </p>
+      </div>
+    </div>
+  </body>
+</html>
